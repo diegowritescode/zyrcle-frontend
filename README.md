@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **Archived: this is the hackathon version of Zyrcle (May 2025, first place at Avalanche Hackadev).**
+> Zyrcle has since been rebuilt from scratch as one platform, with its own Avalanche L1, a signed
+> device protocol, smart accounts, an Android app and an operator console:
+> **[github.com/diegowritescode/zyrcle](https://github.com/diegowritescode/zyrcle)** · live at
+> [zyrcle.deviego.xyz](https://zyrcle.deviego.xyz). This frontend is kept as it was on that day.
+
 > **This repository is archived.** Zyrcle continues in the monorepo
 > [github.com/diegowritescode/zyrcle](https://github.com/diegowritescode/zyrcle), where this code was
 > imported with its full history (tag `v0-hackathon`, folder `apps/web` at that tag) and then rebuilt.
